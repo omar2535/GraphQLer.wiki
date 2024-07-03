@@ -8,7 +8,7 @@ Quick installation can be done using pip:
 pip install GraphQLer
 ```
 
-For a more in-depth guide, check out the [installation guide](./docs/installation.md).
+For a more in-depth guide, check out the [installation guide](./installation).
 
 ## Usage
 
