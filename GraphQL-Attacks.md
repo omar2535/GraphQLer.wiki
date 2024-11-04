@@ -1,0 +1,1 @@
+In this page, we will outline the attacks that GraphQLer does and what it detects
